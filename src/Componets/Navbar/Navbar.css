@@ -1,0 +1,102 @@
+nav{
+    width: 100%;
+    /* background-color: #333; */
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 0 ;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+nav h2::first-letter{
+    font-size: 35px;
+    color: red;
+}
+nav h2:hover{
+    /* text-decoration: underline; */
+    padding-bottom: 2px;
+    border-bottom: 3px solid yellow;
+}
+nav span{
+    color: red;
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 5px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+nav ul li:hover{
+    color: orangered;
+    text-decoration-line: underline;
+    text-underline-offset: 5px;
+}
+.dark-nav{
+    background-color: #212EAD;
+    transition: 0.5s;
+}
+.menuIcon{
+    display: none;
+}
+.btn{
+    background: linear-gradient(to right, yellow, blue);
+    color: #fff;
+    border: 1px solid #fff;
+}
+.btn:hover{
+    background: linear-gradient(to left,black, orangered);
+    
+}
+
+/* ------Media Query------*/
+
+@media (max-width: 1000px){
+    .logo{
+        width: 140px;
+    }
+    nav ul li{
+        margin: 10px 15px;
+    }
+}
+@media (max-width: 840px){
+    nav{
+        padding: 15px 0;
+        background-color: #212EAD;
+    }
+    nav ul{
+        position: fixed;
+        top: 75px;
+        right: 0;
+        bottom: 110px;
+        background-color: #777ca7;
+        z-index: -1;
+        padding-top: 40px;
+        width: 100%;
+        transition: 0.5s;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    nav ul li{
+        display: block;
+        margin: 20px 40px;
+
+    }
+    .menuIcon{
+        display: block;
+        width: 30px;
+        cursor: pointer;
+        color: #fff;
+    }
+    .hideMobMenu{
+        right: -100%;
+        transition: 0.5s;
+    }
+}
